@@ -2347,5 +2347,34 @@
         "losses": 45
       }
     ]
+  },
+  {
+    "at": "2026-12-02T02:29:11.457Z",
+    "entries": [
+      {
+        "queueType": "RANKED_PREMADE_5x5",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "leaguePoints": 36,
+        "wins": 6,
+        "losses": 5
+      },
+      {
+        "queueType": "RANKED_SOLO_5x5",
+        "tier": "MASTER",
+        "rank": "I",
+        "leaguePoints": 546,
+        "wins": 111,
+        "losses": 98
+      },
+      {
+        "queueType": "RANKED_FLEX_SR",
+        "tier": "DIAMOND",
+        "rank": "II",
+        "leaguePoints": 75,
+        "wins": 57,
+        "losses": 45
+      }
+    ]
   }
 ]
