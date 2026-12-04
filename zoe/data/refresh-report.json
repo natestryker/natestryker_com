@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02T01:54:12.454Z",
+  "previousAssetVersion": "16.23.1",
+  "assetVersion": "16.23.1",
+  "currentPatch": "26.23",
+  "championCount": 173,
+  "addedChampions": [],
+  "removedItems": [],
+  "changedItems": [],
+  "runesChanged": false,
+  "suggestedReviews": [],
+  "missingRoleMappings": [],
+  "preservedAuthoredRecords": 173,
+  "note": "Review suggestions only. Matchup recommendations, review flags, reviews, manual role mappings, target patch, and guide update date are unchanged."
+}

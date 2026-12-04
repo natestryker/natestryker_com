@@ -1,4 +1,4 @@
-import {LIMITS, decode, encode, safePath, stem} from './core.mjs';
+import {LIMITS, decode, encode, safePath, stem, uniqueNames} from './core.mjs';
 let zipLibrary;
 const crcTable=Uint32Array.from({length:256},(_,value)=>{for(let bit=0;bit<8;bit++)value=(value>>>1)^((value&1)?0xedb88320:0);return value>>>0;});
 function lib() { if(!zipLibrary) { importScripts('../pdf-image-converter/vendor/fflate.js'); zipLibrary=self.fflate; } return zipLibrary; }
@@ -15,6 +15,7 @@ export function zipIndex(bytes) {
   for(let i=0;i<count;i++) {
     if(offset+46>end||view.getUint32(offset,true)!==0x02014b50)throw new Error('Invalid ZIP directory.');
     const flags=view.getUint16(offset+8,true),method=view.getUint16(offset+10,true), size=view.getUint32(offset+24,true), n=view.getUint16(offset+28,true),extra=view.getUint16(offset+30,true),comment=view.getUint16(offset+32,true);
+    if([view.getUint32(offset+20,true),size,view.getUint32(offset+42,true)].includes(0xffffffff))throw new Error('ZIP64 archives are not supported.');
     if(flags&1)throw new Error('Encrypted ZIP archives are not supported.');
     if(![0,8].includes(method))throw new Error('This ZIP uses a compression method that is not supported.');
     if(offset+46+n+extra+comment>end)throw new Error('Truncated ZIP directory.');
@@ -32,7 +33,7 @@ export function unzip(bytes) {
   const index=zipIndex(bytes),entries=lib().unzipSync(bytes),out=[];
   for(const item of index) {
     if(item.path.endsWith('/'))continue;
-    const bytes=entries[item.path];
+    const bytes=Object.hasOwn(entries,item.path)?entries[item.path]:null;
     if(!bytes||bytes.length!==item.size)throw new Error('ZIP contents do not match its directory.');
     let crc=0xffffffff;for(const byte of bytes)crc=crcTable[(crc^byte)&255]^(crc>>>8);
     if(((crc^0xffffffff)>>>0)!==item.crc)throw new Error('ZIP checksum mismatch: the archive may be damaged.');
@@ -43,7 +44,7 @@ export function unzip(bytes) {
 export function zip(entries) {
   if(entries.length>LIMITS.entries)throw new Error('Too many files for one ZIP.');
   const files=Object.create(null);let total=0;
-  for(const entry of entries) { safePath(entry.name);total+=entry.bytes.length;if(total>LIMITS.outputs)throw new Error('Outputs are too large to package.');files[entry.name]=entry.bytes; }
+  for(const entry of uniqueNames(entries)) { safePath(entry.name);total+=entry.bytes.length;if(total>LIMITS.outputs)throw new Error('Outputs are too large to package.');files[entry.name]=entry.bytes; }
   return lib().zipSync(files,{level:0});
 }
 export function gunzip(bytes) {

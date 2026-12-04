@@ -1,10 +1,12 @@
 [
   {
     "name": "dompurify",
-    "version": "3.4.18",
+    "version": "3.5.1",
     "license": "(MPL-2.0 OR Apache-2.0)",
-    "archive_sha256": "8b86f79c6481fec23dd81d4de32179422668912ed033c0c47e786a6e70cb3379",
-    "gitHead": null
+    "archive_sha256": "a13c474a366d6541480de303d81602ee7c5c2f1f4f343e8ccb0cc004a4e9e7ca",
+    "gitHead": null,
+    "archive_integrity": "sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==",
+    "file_sha256": "a13be6d8a4a810f42894a3112b219d642e403146100afee22d923a0ae9476d64"
   },
   {
     "name": "@ffmpeg/core",
@@ -15,10 +17,12 @@
   },
   {
     "name": "js-yaml",
-    "version": "4.1.1",
+    "version": "4.3.2",
     "license": "MIT",
-    "archive_sha256": "948181607d4fb62dde7b9e04a62d89b20e62cd0c5659ceb711bc31768d00436f",
-    "gitHead": null
+    "archive_sha256": "c7b241d2224cf9253ff53854aa4cee87da91bd889c4d0fa3a3ffd1041ecee5b1",
+    "gitHead": null,
+    "archive_integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==",
+    "file_sha256": "32391560601990bb6e0daabd8106a35a6a539de088532413931a70a4cb4f4769"
   },
   {
     "name": "mammoth",
@@ -88,5 +92,13 @@
     "version": "1.16.0",
     "license": "MIT",
     "archive_sha256": "bb6f5c7e4ac6de569e4f3eee38122b56d777c387ec74fbb1a7075adf37097df6"
+  },
+  {
+    "name": "fflate",
+    "version": "0.8.3",
+    "license": "MIT",
+    "archive_sha256": "38c2cd824402407b43153c782274aec2ea83ea688e4aa0b743c5f2c305857d92",
+    "archive_integrity": "sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==",
+    "file_sha256": "462ef8041fc970e3615a20a9dd2b2e3047a073b2da729ef4f02b634bba8b7b83"
   }
 ]

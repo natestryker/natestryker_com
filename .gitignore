@@ -1,0 +1,12 @@
+# Private Zoe state: never commit drafts, recovery files, or machine-local files.
+/local-tools/zoe-editor/state/
+/local-tools/zoe-editor/backups/
+/local-tools/zoe-editor/*.local.*
+/.local/
+/.zoe-local/
+/_site/
+/node_modules/
+/.env
+/.env.*
+*.log
+/Image-to-Minecraft-Converter/test-output/

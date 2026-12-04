@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": 1,
+  "lastSuccessfulVerification": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "coverage": {
+    "complete": false,
+    "fromPatch": "7.23",
+    "toPatch": "26.21",
+    "checkedThroughPatch": "26.23",
+    "note": "Documented Summoner's Rift gameplay history from Zoe's release. Riot patch notes are primary where retrievable; older records and explicitly labelled undocumented changes use the League of Legends Wiki. Audio-only, shop-recommendation-only and mode-specific balance changes are excluded. One historical change cannot be assigned to a patch.",
+    "gaps": [
+      "The Wiki documents a W enemy-champion shard-drop range change from 2200 units to global under Unknown Patch. Its date and patch are unverified; see undated changes.",
+      "Original Riot patch-note pages for 2017–2019 could not be retrieved. Those entries cite the current Wiki's individual historical patch records and are labelled secondary-historical.",
+      "Some undocumented details are present only in the Wiki: 12.16 shard-drop chance, 11.1 exact armor rounding, 10.23 November 12 Teleport hotfix and 9.6 spell-shield behavior. They are labelled per change.",
+      "Original release-kit numerical records differ across historical Wiki pages. The release event records the kit milestone without choosing disputed coefficients."
+    ],
+    "exclusions": [
+      "25.20 and 25.19 yoyo audio restoration",
+      "11.15 taunt voice restoration",
+      "10.6 recommended shop items",
+      "ARAM, Arena, Wild Rift, League Classic and cosmetic-only changes"
+    ],
+    "dateConvention": "Patch release dates are the US live-patch dates recorded by the Wiki, or Riot's 2026 patch schedule; these can differ from patch-note publication dates. Hotfix effective dates are recorded separately on the affected change.",
+    "sources": [
+      {
+        "title": "Riot Games — Game updates",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/"
+      },
+      {
+        "title": "Riot Games — 2026 patch schedule",
+        "url": "https://support-leagueoflegends.riotgames.com/hc/en-us/articles/360018987893-Patch-Schedule-League-of-Legends"
+      },
+      {
+        "title": "League of Legends Wiki — live Zoe patch history",
+        "url": "https://wiki.leagueoflegends.com/en-us/Zoe/Patch_history"
+      },
+      {
+        "title": "Riot Games — 26.22 notes (no direct Zoe gameplay change)",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-22-notes/"
+      },
+      {
+        "title": "Riot Games — 26.23 notes (Zoe cosmetics only)",
+        "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-23-notes/"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "patch": "26.21",
+      "releaseDate": "2026-10-21",
+      "summary": "Spell Thief Smite drop correction",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Minion shards no longer grant a 1000-damage Smite before the intended point.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 26.21 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-21-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V26.21",
+          "url": "https://wiki.leagueoflegends.com/en-us/V26.21"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "26.09",
+      "releaseDate": "2026-04-29",
+      "summary": "Spell Thief damage and Bubble cooldown tradeoff",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Each of the three bolts deals less base magic damage.",
+          "previousValue": [
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "newValue": [
+            15,
+            25,
+            35,
+            45,
+            55
+          ]
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Each bolt's AP ratio is lower.",
+          "previousValue": "15% AP per bolt (45% AP total)",
+          "newValue": "10% AP per bolt (30% AP total)"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "The base cooldown is longer at every rank.",
+          "previousValue": "16/15/14/13/12 seconds",
+          "newValue": "18/17/16/15/14 seconds"
+        },
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Hitting an enemy champion now refunds part of the cooldown.",
+          "previousValue": "No champion-hit refund",
+          "newValue": "16/19.5/23/26.5/30% of cooldown"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 26.09 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-9-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V26.09",
+          "url": "https://wiki.leagueoflegends.com/en-us/V26.09"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "25.15",
+      "releaseDate": "2025-07-30",
+      "summary": "Bubble minimap and Mel reflection corrections",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "The trap marker disappears from the minimap when its trap expires.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Mel's W can reflect Bubble after Zoe has hit Mel with an attack or passive.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 25.15 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-15-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V25.15",
+          "url": "https://wiki.leagueoflegends.com/en-us/V25.15"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "25.14",
+      "releaseDate": "2025-07-16",
+      "summary": "Early Q damage reduced; W base damage shifted toward AP scaling",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "The level-based damage component is lower before level 15.",
+          "previousValue": "7–50 (champion level 1–18); 50/80/110/140/170 rank damage and 60% AP unchanged",
+          "newValue": "2–50 (champion level 1–18); levels 15–18 unchanged",
+          "detail": "Historical level progression: previously 7 at level 1, +1 at level 2, +2 per level through 11, +3 through 15, +4 thereafter. Now 2 at level 1, +2 per level through 9, +3 through 13, +4 thereafter."
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Total base damage across all three bolts is lower.",
+          "previousValue": [
+            75,
+            105,
+            135,
+            165,
+            195
+          ],
+          "newValue": [
+            60,
+            90,
+            120,
+            150,
+            180
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "The combined AP ratio of the three bolts is higher.",
+          "previousValue": "40% AP total",
+          "newValue": "45% AP total"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 25.14 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-14-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V25.14",
+          "url": "https://wiki.leagueoflegends.com/en-us/V25.14"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "25.08",
+      "releaseDate": "2025-04-16",
+      "summary": "Paddle Star secondary-target penalty removed",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "Nearby secondary targets now take the full explosion damage.",
+          "previousValue": "80% of primary-target damage",
+          "newValue": "100% of primary-target damage"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 25.08 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-08-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V25.08",
+          "url": "https://wiki.leagueoflegends.com/en-us/V25.08"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "25.S1.2",
+      "releaseDate": "2025-01-23",
+      "summary": "Spell Thief summoner spell icon correction",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Stolen summoner spells use the new summoner spell icons.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 25.S1.2 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-s1-2-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V25.S1.2",
+          "url": "https://wiki.leagueoflegends.com/en-us/V25.S1.2"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "25.S1.1",
+      "releaseDate": "2025-01-09",
+      "summary": "Zoe-specific Axiom Arcanist substitution",
+      "changes": [
+        {
+          "classification": "System interaction",
+          "ability": "Miscellaneous",
+          "description": "Axiom Arcanist is replaced with Nimbus Cloak when selected on Zoe.",
+          "previousValue": "Axiom Arcanist",
+          "newValue": "Nimbus Cloak",
+          "verification": "Secondary historical record; Zoe-specific substitution is documented by the Wiki, but not mentioned in Riot's patch article."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 25.S1.1 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-s1-1-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V25.S1.1",
+          "url": "https://wiki.leagueoflegends.com/en-us/V25.S1.1"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary",
+      "verificationNotes": "The general rune introduction is in Riot's article. Zoe's automatic substitution is documented in the secondary historical record."
+    },
+    {
+      "patch": "14.22",
+      "releaseDate": "2024-11-06",
+      "summary": "Spell Thief Teleport, Shurelya and Flash corrections",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Enemy Unleashed Teleport casts correctly produce a shard.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "A Shurelya's Battlesong shard correctly grants its movement-speed active.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Flashing without an active Spell Thief buff no longer desynchronizes Zoe's displayed position.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 14.22 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-22-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V14.22",
+          "url": "https://wiki.leagueoflegends.com/en-us/V14.22"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "14.9",
+      "releaseDate": "2024-05-01",
+      "summary": "Champion radii reduced",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Zoe's gameplay collision radius is smaller.",
+          "previousValue": "65 units",
+          "newValue": "55 units"
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "Base stats",
+          "description": "Zoe's pathfinding radius is smaller.",
+          "previousValue": "35 units",
+          "newValue": "30 units"
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "Base stats",
+          "description": "Zoe's selection radius is smaller.",
+          "previousValue": "120 units",
+          "newValue": "100 units"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 14.9 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-9-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V14.9",
+          "url": "https://wiki.leagueoflegends.com/en-us/V14.9"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "14.7",
+      "releaseDate": "2024-04-03",
+      "summary": "Hydra shard activations repaired",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Profane Hydra and Titanic Hydra shards apply their effects when activated.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 14.7 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-7-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V14.7",
+          "url": "https://wiki.leagueoflegends.com/en-us/V14.7"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "14.2",
+      "releaseDate": "2024-01-24",
+      "summary": "Ravenous Hydra shard activation repaired",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Activating a Ravenous Hydra shard no longer produces no effect.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 14.2 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-14-2-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V14.2",
+          "url": "https://wiki.leagueoflegends.com/en-us/V14.2"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.22",
+      "releaseDate": "2023-11-08",
+      "summary": "Base attack speed increased",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Zoe starts with a faster base attack speed.",
+          "previousValue": "0.625 attacks/second",
+          "newValue": "0.658 attacks/second"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.22 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-22-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.22",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.22"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.18",
+      "releaseDate": "2023-09-13",
+      "summary": "Goredrinker and Stridebreaker shard correction",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Goredrinker and Stridebreaker actives correctly produce usable shards.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.18 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-18-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.18",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.18"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.17",
+      "releaseDate": "2023-08-30",
+      "summary": "Health regeneration and early Bubble resistance reduction increased",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base health regeneration is higher.",
+          "previousValue": "6.5 health per 5 seconds",
+          "newValue": "7.5 health per 5 seconds"
+        },
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "The sleep's magic-resistance reduction is flat across ranks.",
+          "previousValue": "20/22.5/25/27.5/30%",
+          "newValue": "30% at every rank"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.17 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-17-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.17",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.17"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.11",
+      "releaseDate": "2023-06-01",
+      "summary": "Obsolete Prowler's Claw shards removed",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "The removed Prowler's Claw active no longer appears as a shard.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.11 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-11-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.11",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.11"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.7",
+      "releaseDate": "2023-04-05",
+      "summary": "Smite shard icon correction",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Smite shards display the appropriate current icon.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.7 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-7-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.7",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.7"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "13.1b",
+      "releaseDate": "2023-01-26",
+      "summary": "Bubble gains magic-resistance reduction during sleep",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Sleeping targets lose magic resistance until they wake.",
+          "previousValue": "No magic-resistance reduction",
+          "newValue": "20/22.5/25/27.5/30% magic-resistance reduction"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 13.1b notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-13-1b-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V13.1b",
+          "url": "https://wiki.leagueoflegends.com/en-us/V13.1b"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "12.16",
+      "releaseDate": "2022-08-24",
+      "summary": "More accessible shards and stronger Bubble damage",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "Allied champion minion kills can release shards near Zoe.",
+          "previousValue": "Only Zoe's minion last hits release the shard",
+          "newValue": "Allied champion last hits also release it within 1500 units"
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "The minion shard drop chance is higher.",
+          "previousValue": "8⅓%",
+          "newValue": "10%",
+          "verification": "Drop-rate numbers are documented by the secondary historical record; omitted from Riot's article."
+        },
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Initial magic damage and maximum wake-up bonus damage gain base damage.",
+          "previousValue": [
+            60,
+            100,
+            140,
+            180,
+            220
+          ],
+          "newValue": [
+            70,
+            110,
+            150,
+            190,
+            230
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Both the initial hit and maximum wake-up bonus use a higher AP ratio.",
+          "previousValue": "40% AP",
+          "newValue": "45% AP"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.16 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-16-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.16",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.16"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary",
+      "verificationNotes": "The drop-rate change is from the Wiki's historical record; the remaining changes are confirmed in Riot's notes."
+    },
+    {
+      "patch": "12.13",
+      "releaseDate": "2022-07-13",
+      "summary": "EDG Zoe sleep visibility improved",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "EDG Zoe's sleep indicator is easier to see, including in the river.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.13 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-13-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.13",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.13"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "12.10",
+      "releaseDate": "2022-05-25",
+      "summary": "Zoe base-stat changes in the Champion Durability Update",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base health is higher.",
+          "previousValue": 560,
+          "newValue": 630
+        },
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Health gained per level is higher.",
+          "previousValue": 92,
+          "newValue": 106
+        },
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Armor gained per level is higher.",
+          "previousValue": 3.5,
+          "newValue": 4.7
+        },
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Magic resistance gained per level is higher.",
+          "previousValue": 0.5,
+          "newValue": 1.3
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.10 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-10-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.10",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.10"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "12.8",
+      "releaseDate": "2022-04-27",
+      "summary": "Paddle Star and Portal Jump mana costs reduced",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "Paddle Star costs less mana at every rank.",
+          "previousValue": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "newValue": [
+            40,
+            45,
+            50,
+            55,
+            60
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "R",
+          "description": "Portal Jump costs less mana.",
+          "previousValue": 50,
+          "newValue": 40
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.8 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-8-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.8",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.8"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "12.4",
+      "releaseDate": "2022-02-16",
+      "summary": "Stolen Smite damage display corrected",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "The Spell Thief icon reports the correct damage of its Smite shard.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.4 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-4-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.4",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.4"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "12.2",
+      "releaseDate": "2022-01-20",
+      "summary": "Unleashed Teleport shard drops corrected",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Enemy Teleports after minute 14 correctly drop Unleashed Teleport shards.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 12.2 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-12-2-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V12.2",
+          "url": "https://wiki.leagueoflegends.com/en-us/V12.2"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "11.18",
+      "releaseDate": "2021-09-09",
+      "summary": "Bubble cooldown nerf from 9.6 reverted",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Bubble can be cast more frequently at every rank.",
+          "previousValue": "20/18.5/17/15.5/14 seconds",
+          "newValue": "16/15/14/13/12 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 11.18 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-18-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V11.18",
+          "url": "https://wiki.leagueoflegends.com/en-us/V11.18"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "11.2",
+      "releaseDate": "2021-01-21",
+      "summary": "Spell Thief's item pool and inventory interactions updated",
+      "changes": [
+        {
+          "classification": "Adjustment",
+          "ability": "W",
+          "description": "Eight item actives are added to the minion shard pool.",
+          "previousValue": "These actives were unavailable from minion shards",
+          "newValue": "Goredrinker, Locket of the Iron Solari, Prowler's Claw, Randuin's Omen, Shurelya's Battlesong, Stridebreaker, Turbo Chemtank, Youmuu's Ghostblade"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Minion shards can no longer contain Redemption.",
+          "previousValue": "Redemption in the minion shard pool",
+          "newValue": "Redemption removed from the minion shard pool"
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Using an item shard does not put the matching inventory item on cooldown.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "An item used after its damaging shard no longer deals zero damage.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 11.2 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-2-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V11.2",
+          "url": "https://wiki.leagueoflegends.com/en-us/V11.2"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "11.1",
+      "releaseDate": "2021-01-06",
+      "summary": "Armor rounding and Imperial Mandate interaction",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base armor is rounded upward.",
+          "previousValue": 20.8,
+          "newValue": 21,
+          "verification": "Exact Zoe rounding values are documented by the secondary historical record."
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Bubble correctly activates Imperial Mandate's Coordinated Fire.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 11.1 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-11-1-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V11.1",
+          "url": "https://wiki.leagueoflegends.com/en-us/V11.1"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "10.24",
+      "releaseDate": "2020-11-24",
+      "summary": "Horizon Focus and Teleport shard corrections",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Collecting a shard while channeling stolen Teleport no longer duplicates the Teleport shard.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Bubble correctly activates Horizon Focus.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 10.24 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-24-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V10.24",
+          "url": "https://wiki.leagueoflegends.com/en-us/V10.24"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "10.23",
+      "releaseDate": "2020-11-11",
+      "summary": "Item-system shard update and Teleport hotfix",
+      "changes": [
+        {
+          "classification": "Adjustment",
+          "ability": "W",
+          "description": "The shard pool accounts for the new and removed preseason items.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "W",
+          "description": "Invalid enemy Teleport attempts no longer create a Teleport shard.",
+          "previousValue": null,
+          "newValue": null,
+          "effectiveDate": "2020-11-12",
+          "verification": "November 12 hotfix documented in the secondary historical record."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 10.23 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-23-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V10.23",
+          "url": "https://wiki.leagueoflegends.com/en-us/V10.23"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary",
+      "verificationNotes": "The November 12 Teleport hotfix is recorded separately from the initial patch by the Wiki."
+    },
+    {
+      "patch": "10.20",
+      "releaseDate": "2020-09-30",
+      "summary": "Arcanist Bubble duration display corrected",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Arcanist and Prestige Arcanist trap effects last for the ability's full duration.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 10.20 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-20-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V10.20",
+          "url": "https://wiki.leagueoflegends.com/en-us/V10.20"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "10.14",
+      "releaseDate": "2020-07-08",
+      "summary": "Approach Velocity interaction repaired",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Bubble correctly triggers Approach Velocity.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 10.14 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-14-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V10.14",
+          "url": "https://wiki.leagueoflegends.com/en-us/V10.14"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "10.13",
+      "releaseDate": "2020-06-24",
+      "summary": "Bubble applies its Baron debuff consistently",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Bubble applies its debuff to Baron regardless of Zoe's casting position.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Riot Games — Patch 10.13 notes",
+          "url": "https://www.leagueoflegends.com/en-us/news/game-updates/patch-10-13-notes/"
+        },
+        {
+          "title": "League of Legends Wiki — V10.13",
+          "url": "https://wiki.leagueoflegends.com/en-us/V10.13"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "official-and-secondary"
+    },
+    {
+      "patch": "9.18",
+      "releaseDate": "2019-09-11",
+      "summary": "More Sparkles base damage increased",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "passive",
+          "description": "The level-based bonus magic damage is higher.",
+          "previousValue": [
+            10,
+            12,
+            16,
+            20,
+            24,
+            28,
+            34,
+            40,
+            46,
+            52,
+            60,
+            68,
+            76,
+            84,
+            94,
+            104,
+            114,
+            124
+          ],
+          "newValue": [
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            42,
+            48,
+            54,
+            60,
+            66,
+            74,
+            82,
+            90,
+            100,
+            110,
+            120,
+            130
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V9.18",
+          "url": "https://wiki.leagueoflegends.com/en-us/V9.18"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "9.15",
+      "releaseDate": "2019-07-31",
+      "summary": "Bubble targeting on river terrain corrected",
+      "changes": [
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Bubble targeting uses the correct positions in Summoner's Rift's river and Howling Abyss.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V9.15",
+          "url": "https://wiki.leagueoflegends.com/en-us/V9.15"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "9.6",
+      "releaseDate": "2019-03-20",
+      "summary": "Longer Bubble cooldown and weaker slow",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "Bubble's cooldown is longer.",
+          "previousValue": "16/15/14/13/12 seconds",
+          "newValue": "20/18.5/17/15.5/14 seconds"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "The maximum drowsy slow is weaker.",
+          "previousValue": "10/20/30/40/50%",
+          "newValue": "10/15/20/25/30%"
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "A spell-shielded ground trap no longer deals damage.",
+          "previousValue": null,
+          "newValue": null,
+          "verification": "Undocumented change in the Wiki's historical record; not an official Riot explanation."
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V9.6",
+          "url": "https://wiki.leagueoflegends.com/en-us/V9.6"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.21",
+      "releaseDate": "2018-10-24",
+      "summary": "Paddle Star damage and Bubble cooldown improved",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "The rank-based base damage is higher after rank 1.",
+          "previousValue": [
+            50,
+            75,
+            100,
+            125,
+            150
+          ],
+          "newValue": [
+            50,
+            80,
+            110,
+            140,
+            170
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "E",
+          "description": "Higher ranks have a shorter cooldown.",
+          "previousValue": "16/15.5/15/14.5/14 seconds",
+          "newValue": "16/15/14/13/12 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.21",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.21"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.16",
+      "releaseDate": "2018-08-15",
+      "summary": "Passive and Spell Thief damage reduced",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "passive",
+          "description": "More Sparkles deals less base damage by champion level.",
+          "previousValue": [
+            12,
+            15,
+            20,
+            25,
+            30,
+            35,
+            48,
+            53,
+            67,
+            73,
+            79,
+            86,
+            93,
+            100,
+            109,
+            117,
+            126,
+            135
+          ],
+          "newValue": [
+            10,
+            12,
+            16,
+            20,
+            24,
+            28,
+            34,
+            40,
+            46,
+            52,
+            60,
+            68,
+            76,
+            84,
+            94,
+            104,
+            114,
+            124
+          ]
+        },
+        {
+          "classification": "Nerf",
+          "ability": "passive",
+          "description": "More Sparkles has a smaller AP ratio.",
+          "previousValue": "32.5% AP",
+          "newValue": "20% AP"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "The combined bolt AP ratio is lower.",
+          "previousValue": "55% AP total",
+          "newValue": "40% AP total"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.16",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.16"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.14",
+      "releaseDate": "2018-07-18",
+      "summary": "Spell Thief base damage and scaling reduced",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Total base damage across the three bolts is lower.",
+          "previousValue": [
+            75,
+            120,
+            165,
+            210,
+            255
+          ],
+          "newValue": [
+            75,
+            105,
+            135,
+            165,
+            195
+          ]
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "The total bolt AP ratio is lower.",
+          "previousValue": "65% AP total",
+          "newValue": "55% AP total"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.14",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.14"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.13",
+      "releaseDate": "2018-06-27",
+      "summary": "Spell Thief scaling and movement-speed duration reduced",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "The total bolt AP ratio is lower.",
+          "previousValue": "75% AP total",
+          "newValue": "65% AP total"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Bonus movement speed expires earlier at higher ranks.",
+          "previousValue": "2/2.5/3/3.5/4 seconds",
+          "newValue": "2/2.25/2.5/2.75/3 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.13",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.13"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.9",
+      "releaseDate": "2018-05-02",
+      "summary": "Mana redistributed toward the early game",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base mana is higher.",
+          "previousValue": 340,
+          "newValue": 425
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Base stats",
+          "description": "Mana gained per level is lower.",
+          "previousValue": 50,
+          "newValue": 25
+        },
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base mana regeneration is higher.",
+          "previousValue": "6 mana per 5 seconds",
+          "newValue": "8 mana per 5 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.9",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.9"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.5",
+      "releaseDate": "2018-03-07",
+      "summary": "Attack range and damage distribution adjusted",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Basic attack range is longer.",
+          "previousValue": "525 units",
+          "newValue": "550 units"
+        },
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "Rank-based base damage is higher.",
+          "previousValue": [
+            45,
+            60,
+            75,
+            90,
+            105
+          ],
+          "newValue": [
+            50,
+            75,
+            100,
+            125,
+            150
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "Paddle Star gains an additional level-based damage component.",
+          "previousValue": "No separate level component",
+          "newValue": [
+            7,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            29,
+            32,
+            35,
+            38,
+            42,
+            46,
+            50
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "Paddle Star's AP ratio is higher.",
+          "previousValue": "20% AP",
+          "newValue": "60% AP"
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "Q",
+          "description": "Paddle Star no longer delivers passive damage to its first target.",
+          "previousValue": "More Sparkles damage on the first target",
+          "newValue": "No More Sparkles application from Q"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Secondary explosion targets take reduced damage.",
+          "previousValue": "100% damage",
+          "newValue": "80% damage"
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "Shard pickup range matches the longer attack range.",
+          "previousValue": "525 units",
+          "newValue": "550 units"
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "Total base bolt damage is higher.",
+          "previousValue": [
+            70,
+            115,
+            160,
+            205,
+            250
+          ],
+          "newValue": [
+            75,
+            120,
+            165,
+            210,
+            255
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "The combined AP ratio of the bolts is higher.",
+          "previousValue": "60% AP total",
+          "newValue": "75% AP total"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.5",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.5"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.4",
+      "releaseDate": "2018-02-22",
+      "summary": "Major redistribution of power across Zoe's kit",
+      "changes": [
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base health is higher.",
+          "previousValue": 526,
+          "newValue": 560
+        },
+        {
+          "classification": "Buff",
+          "ability": "Base stats",
+          "description": "Base attack damage is higher.",
+          "previousValue": 56,
+          "newValue": 58
+        },
+        {
+          "classification": "Buff",
+          "ability": "passive",
+          "description": "The passive's level progression is front-loaded.",
+          "previousValue": [
+            12,
+            15,
+            18,
+            22,
+            26,
+            31,
+            37,
+            43,
+            49,
+            56,
+            64,
+            73,
+            82,
+            91,
+            101,
+            112,
+            123,
+            135
+          ],
+          "newValue": [
+            12,
+            15,
+            20,
+            25,
+            30,
+            35,
+            48,
+            53,
+            67,
+            73,
+            79,
+            86,
+            93,
+            100,
+            109,
+            117,
+            126,
+            135
+          ]
+        },
+        {
+          "classification": "Buff",
+          "ability": "passive",
+          "description": "The passive's AP ratio is higher.",
+          "previousValue": "25% AP",
+          "newValue": "32.5% AP"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Rank-based base damage is lower.",
+          "previousValue": [
+            45,
+            75,
+            105,
+            135,
+            165
+          ],
+          "newValue": [
+            45,
+            60,
+            75,
+            90,
+            105
+          ]
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Paddle Star's AP ratio is lower.",
+          "previousValue": "40% AP",
+          "newValue": "20% AP"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Secondary targets no longer receive passive damage.",
+          "previousValue": "More Sparkles applied beyond the first target",
+          "newValue": "More Sparkles applies only to the first target"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Teleport is removed from minion drops.",
+          "previousValue": "Teleport can drop from minions",
+          "newValue": "No Teleport minion drops"
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "The movement-speed bonus is stronger at early ranks.",
+          "previousValue": "10/25/40/55/70%",
+          "newValue": "30/40/50/60/70%"
+        },
+        {
+          "classification": "Buff",
+          "ability": "W",
+          "description": "The combined bolt AP ratio is higher.",
+          "previousValue": "40% AP total",
+          "newValue": "60% AP total"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "Champion hits no longer refund Bubble's cooldown.",
+          "previousValue": "10/15/20/25/30% refund",
+          "newValue": "No refund"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "Cleansing drowsy prevents the subsequent sleep.",
+          "previousValue": "Drowsy removal does not prevent sleep",
+          "newValue": "Drowsy removal prevents sleep"
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "R",
+          "description": "Portal Jump can escape Swain's Demonic Ascension drain area.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "R",
+          "description": "Portal Jump no longer grants permanent immunity to unit collision.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.4",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.4"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.3",
+      "releaseDate": "2018-02-07",
+      "summary": "Paddle Star cooldown increased",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Paddle Star's cooldown is longer.",
+          "previousValue": "7.5/7/6.75/6.5/6.25 seconds",
+          "newValue": "8.5/8/7.5/7/6.5 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.3",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.3"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "8.1",
+      "releaseDate": "2018-01-10",
+      "summary": "Portal positioning, shard pool and trap timing adjusted",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "Damage calculations register Zoe's new Portal Jump position later.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Hextech Gunblade is removed from minion drops.",
+          "previousValue": "Hextech Gunblade minion shards",
+          "newValue": "No Hextech Gunblade minion shards"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "A ground trap takes longer to arm.",
+          "previousValue": "0.6 seconds",
+          "newValue": "0.8 seconds"
+        },
+        {
+          "classification": "Buff",
+          "ability": "R",
+          "description": "The delay before entering the portal is removed.",
+          "previousValue": "0.1 seconds",
+          "newValue": "0 seconds"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V8.1",
+          "url": "https://wiki.leagueoflegends.com/en-us/V8.1"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "7.24b",
+      "releaseDate": "2017-12-14",
+      "summary": "Paddle Star and Portal Jump timing tightened",
+      "changes": [
+        {
+          "classification": "Adjustment",
+          "ability": "Q",
+          "description": "An active star's range updates when Zoe arrives through the portal, rather than on Portal Jump cast.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "The Paddle Star and Portal Jump combo has a smaller timing window.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V7.24b",
+          "url": "https://wiki.leagueoflegends.com/en-us/V7.24b"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "7.24",
+      "releaseDate": "2017-12-06",
+      "summary": "First major cooldown, shard and Bubble changes",
+      "changes": [
+        {
+          "classification": "Nerf",
+          "ability": "Q",
+          "description": "The cooldown starts at cast completion instead of cast start.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "Q",
+          "description": "Casting E immediately after Q no longer hides the recast indicator.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "Q",
+          "description": "Quick recasts no longer leave a lingering recast indicator.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "Q",
+          "description": "The recast indicator displays correctly as the missile approaches its lifetime limit.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "Q",
+          "description": "Portal Jump reliably extends Paddle Star's range.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Nerf",
+          "ability": "W",
+          "description": "Minion shard pickups remain on the ground for less time.",
+          "previousValue": "40 seconds",
+          "newValue": "20 seconds"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "Cooldown refunds require champion hits.",
+          "previousValue": "All target types grant a refund",
+          "newValue": "Only champion hits grant a refund"
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "E",
+          "description": "The drowsy period before sleep is longer.",
+          "previousValue": "1.3 seconds",
+          "newValue": "1.4 seconds"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "The maximum drowsy slow is weaker.",
+          "previousValue": "30/40/50/60/70%",
+          "newValue": "10/20/30/40/50%"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "Maximum travel beyond a wall is shorter.",
+          "previousValue": "800 units",
+          "newValue": "650 units"
+        },
+        {
+          "classification": "Nerf",
+          "ability": "E",
+          "description": "The ground trap is smaller.",
+          "previousValue": "290-unit radius",
+          "newValue": "250-unit radius"
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Mikael's Crucible correctly removes sleep.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Bug fix",
+          "ability": "E",
+          "description": "Casting beside a wall no longer prematurely stops the bubble.",
+          "previousValue": null,
+          "newValue": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V7.24",
+          "url": "https://wiki.leagueoflegends.com/en-us/V7.24"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical"
+    },
+    {
+      "patch": "7.23",
+      "releaseDate": "2017-11-21",
+      "summary": "Zoe released; first Paddle Star hotfix",
+      "changes": [
+        {
+          "classification": "Adjustment",
+          "ability": "Miscellaneous",
+          "description": "Zoe is released as the Aspect of Twilight.",
+          "previousValue": null,
+          "newValue": "Champion release",
+          "milestone": "Release"
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "passive",
+          "description": "More Sparkles introduces an empowered attack after an ability cast.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "Q",
+          "description": "Paddle Star introduces a redirectable projectile with distance-based damage.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "W",
+          "description": "Spell Thief introduces collectible summoner-spell and item-active shards.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "E",
+          "description": "Sleepy Trouble Bubble introduces drowsy, sleep and a ground trap.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Adjustment",
+          "ability": "R",
+          "description": "Portal Jump introduces a temporary blink and return.",
+          "previousValue": null,
+          "newValue": null
+        },
+        {
+          "classification": "Buff",
+          "ability": "Q",
+          "description": "The November 22 hotfix raises Paddle Star's base damage.",
+          "previousValue": [
+            40,
+            70,
+            100,
+            130,
+            160
+          ],
+          "newValue": [
+            45,
+            75,
+            105,
+            135,
+            165
+          ],
+          "effectiveDate": "2017-11-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "League of Legends Wiki — V7.23",
+          "url": "https://wiki.leagueoflegends.com/en-us/V7.23"
+        }
+      ],
+      "authorCommentary": "",
+      "verifiedDate": "2026-12-01",
+      "verification": "secondary-historical",
+      "verificationNotes": "Release milestone and November 22 hotfix are documented in the historical record. Disputed release-kit coefficients are intentionally not reproduced."
+    }
+  ],
+  "undatedChanges": [
+    {
+      "classification": "Adjustment",
+      "ability": "W",
+      "description": "Enemy champion casts can drop Spell Thief shards at any distance from Zoe.",
+      "previousValue": "2200-unit maximum distance",
+      "newValue": "Global",
+      "verification": "Undocumented; patch and effective date unknown. This is a historical record, not a newly announced change.",
+      "sources": [
+        {
+          "title": "League of Legends Wiki — Zoe patch history, Unknown Patch",
+          "url": "https://wiki.leagueoflegends.com/en-us/Zoe/Patch_history"
+        }
+      ]
+    }
+  ],
+  "maintenance": {
+    "mode": "Manual verification with validated merge; no automatic synchronization",
+    "instructions": "Verify new direct Zoe changes against Riot's patch notes, use the Wiki for historical gaps, create reviewed entry JSON, then run node scripts/zoe-patch-history-source.mjs merge <reviewed-file.json> --verified YYYY-MM-DD. Existing authorCommentary is preserved, changes are deduplicated, and a local backup is written before merging.",
+    "commentaryPolicy": "Existing authorCommentary is never replaced by the merge script. Edit commentary deliberately in the local editor.",
+    "attribution": "Historical factual values were cross-checked against League of Legends Wiki (CC BY-SA 3.0). Descriptions are concise original paraphrases. Riot Games and League of Legends are trademarks of Riot Games."
+  }
+}

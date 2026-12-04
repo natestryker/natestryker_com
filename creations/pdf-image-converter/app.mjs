@@ -154,7 +154,7 @@ async function pdfToImages() {
   const task = pdfjs.getDocument({
     data: new Uint8Array(await state.files[0].arrayBuffer()), password: $('pdf-password').value,
     cMapUrl: assets + 'cmaps/', cMapPacked: true, standardFontDataUrl: assets + 'standard_fonts/',
-    wasmUrl: assets + 'wasm/', iccUrl: assets + 'iccs/', isEvalSupported: false,
+    wasmUrl: assets + 'wasm/', iccUrl: assets + 'iccs/', isEvalSupported: false, enableScripting: false,
   });
   let canvas;
   try {

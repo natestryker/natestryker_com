@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "version": "16.23.1",
+  "verifiedDate": "2026-12-01",
+  "sources": {
+    "riot": "https://developer.riotgames.com/docs/lol",
+    "dataDragon": "https://ddragon.leagueoflegends.com/cdn/16.23.1",
+    "statShards": "https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/default/v1/perks.json",
+    "shardSlots": "https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/default/v1/perkstyles.json",
+    "itemVisibility": "https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/default/v1/items.json"
+  },
+  "abilities": {
+    "passive": {
+      "name": "More Sparkles!",
+      "description": "Zoe's next basic attack after casting a spell deals bonus magic damage.",
+      "icon": "/zoe/assets/16.23.1/abilities/Zoe_P.png"
+    },
+    "Q": {
+      "name": "Paddle Star!",
+      "description": "Zoe fires a missile that she can redirect in flight. Deals more damage the longer it flies in a straight line.",
+      "icon": "/zoe/assets/16.23.1/abilities/ZoeQ.png"
+    },
+    "W": {
+      "name": "Spell Thief",
+      "description": "Zoe can pick up the remnants of enemy summoner spell and active item casts and cast them once herself. Whenever she casts a summoner spell, she gains 3 missiles that fire at the nearest target.",
+      "icon": "/zoe/assets/16.23.1/abilities/ZoeW.png"
+    },
+    "E": {
+      "name": "Sleepy Trouble Bubble",
+      "description": "Causes the target to become drowsy, then fall asleep. While asleep, the target's Magic Resist is reduced. The first source of damage that breaks the sleep is doubled, up to a cap.",
+      "icon": "/zoe/assets/16.23.1/abilities/ZoeE.png"
+    },
+    "R": {
+      "name": "Portal Jump",
+      "description": "Blink to a nearby position for 1 second. Then blink back.",
+      "icon": "/zoe/assets/16.23.1/abilities/ZoeR.png"
+    }
+  },
+  "splash": "/zoe/assets/16.23.1/art/Zoe_0.jpg"
+}

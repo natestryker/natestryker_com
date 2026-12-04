@@ -25,13 +25,13 @@ select,input[type=range]{width:100%;font:inherit;background:var(--card);color:va
 .ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:4px 12px}
 .stat{color:var(--acc);font-weight:700}.gold{color:var(--gold)}.eff{margin:8px 0}
 .chk{display:flex;gap:6px;align-items:center;margin-top:26px;color:var(--ink);font-size:14px}
-</style><link rel="canonical" href="https://natestryker.com/games/lol-lab/"><script src="/assets/clean-urls.js"></script></head><body><main>
+</style><link rel="canonical" href="https://natestryker.com/games/lol-lab/"><script defer src="/assets/clean-urls.js"></script><link rel="icon" type="image/png" href="/images/favicon.png"></head><body><main>
 <h1>LoL LAB</h1><div class="mut" id="meta"></div>
 <nav><button data-t="f" class="on">Frankenstein Champion</button><button data-t="i">Item Generator</button><button data-t="l">Effect Library</button><button data-t="s" id="navs">Saved (0)</button></nav>
 
 <section id="f" class="sec on">
 <div class="ctl"><div><label>Champion pool</label><select id="role"><option>Any</option><option>Assassin</option><option>Fighter</option><option>Mage</option><option>Marksman</option><option>Support</option><option>Tank</option></select></div></div>
-<p><button class="btn pri" onclick="rollAll()">Roll new champion</button></p>
+<p><button class="btn pri" data-action="roll">Roll new champion</button></p>
 <div class="card"><p class="big" id="fn"></p><div class="mut" id="ft"></div></div>
 <div id="fs"></div>
 </section>
@@ -42,7 +42,7 @@ select,input[type=range]{width:100%;font:inherit;background:var(--card);color:va
 <div><label>Tier</label><select id="itr"><option value="c">Component</option><option value="f" selected>Completed item</option><option value="l">Legendary (passive + active)</option></select></div>
 <label class="chk"><input type="checkbox" id="iwd"> Wild mode (adds a drawback)</label>
 </div>
-<p><button class="btn pri" onclick="genItem()">Forge item</button> <button class="btn" onclick="saveItem()">Save item</button> <span class="mut" id="svm"></span></p>
+<p><button class="btn pri" data-action="forge">Forge item</button> <button class="btn" data-action="save-item">Save item</button> <span class="mut" id="svm"></span></p>
 <div class="card" id="io"></div>
 <p class="mut" id="inote"></p>
 </section>
@@ -66,7 +66,7 @@ if(nn){const A=pick(slots).c;let B=pick(slots).c;for(let k=0;k<5&&B===A;k++)B=pi
 $("#fn").textContent=nm;$("#ft").textContent=nm+", "+ttl;
 $("#fs").innerHTML=slots.map((s,i)=>{const a=s.a;let info="";
 if(!s.pas){const free=a[3]==="0"||a[4]==="No Cost",rg=+a[5];info=`<div class="mut">${a[2]!=="0"?"Cooldown "+a[2]+"s &middot; ":""}${free?"No cost":a[3]+" "+a[4]}${rg>0?" &middot; Range "+(rg>=20000?"Global":a[5]):""}</div>`}
-return`<div class="card row"><div class="key">${keys[i]==="Passive"?"P":keys[i]}</div><div class="grow"><b>${a[0]}</b><div class="mut">${a[1]}</div>${info}<div class="src">from ${s.c}</div></div><div><button class="btn sm" onclick="reroll(${i})">Reroll</button><button class="btn sm ${lock[i]?"on":""}" onclick="toggleLock(${i})">${lock[i]?"Locked":"Lock"}</button></div></div>`}).join("")}
+return`<div class="card row"><div class="key">${keys[i]==="Passive"?"P":keys[i]}</div><div class="grow"><b>${a[0]}</b><div class="mut">${a[1]}</div>${info}<div class="src">from ${s.c}</div></div><div><button class="btn sm" data-action="reroll" data-index="${i}">Reroll</button><button class="btn sm ${lock[i]?"on":""}" data-action="lock" data-index="${i}">${lock[i]?"Locked":"Lock"}</button></div></div>`}).join("")}
 /* ---------- Item generator ---------- */
 /* gold per point of each stat (community-known values); keys ending in % are percentages */
 const G={"Health":2.67,"Attack Damage":35,"Ability Power":21.75,"Armor":20,"Magic Resist":18,"Ability Haste":26.67,"Mana":1.4,"Attack Speed%":25,"Critical Strike Chance%":40,"Move Speed":12,"Move Speed%":39.5,"Base Health Regen%":1.5,"Base Mana Regen%":1,"Lethality":30,"Heal and Shield Power%":30,"Magic Penetration":31,"Life Steal%":37.5,"Omnivamp%":45,"Tenacity%":20,"Armor Penetration%":40};
@@ -546,14 +546,15 @@ try{saved=JSON.parse(localStorage.getItem("lolLabSaved")||"[]")}catch(e){}
 const persist=()=>{try{localStorage.setItem("lolLabSaved",JSON.stringify(saved))}catch(e){}};
 const toTxt=h=>h.replace(/<br>/g,"\n").replace(/<\/(div|p)>/g,"\n").replace(/<[^>]+>/g,"").replace(/&middot;/g," | ").replace(/&mdash;/g,"-").replace(/\n{2,}/g,"\n").trim();
 function renderSaved(){$("#navs").textContent="Saved ("+saved.length+")";
-$("#sv").innerHTML=saved.length?`<p><button class="btn" onclick="exportSaved()">Show as text</button></p><textarea id="ex" rows="8" style="display:none;width:100%"></textarea>`+saved.map((x,i)=>`<div class="card">${x.h}<p><button class="btn sm" onclick="delSaved(${i})">Remove</button></p></div>`).join(""):`<p class="mut">Nothing saved yet. Use the Save item button on the Item Generator tab.</p>`}
+$("#sv").innerHTML=saved.length?`<p><button class="btn" data-action="export">Show as text</button></p><textarea id="ex" rows="8" style="display:none;width:100%"></textarea>`+saved.map((x,i)=>`<div class="card">${x.h}<p><button class="btn sm" data-action="remove" data-index="${i}">Remove</button></p></div>`).join(""):`<p class="mut">Nothing saved yet. Use the Save item button on the Item Generator tab.</p>`}
 function saveItem(){if(!cur)return;if(saved.some(x=>x.h===cur.h)){$("#svm").textContent="Already saved.";return}saved.unshift(cur);persist();renderSaved();$("#svm").textContent="Saved! ("+saved.length+" in your list)"}
 function delSaved(i){saved.splice(i,1);persist();renderSaved()}
-function exportSaved(){const e=$("#ex");e.value=saved.map(x=>x.t).join("\n\n----------\n\n");e.style.display="block";e.select();try{navigator.clipboard.writeText(e.value)}catch(_){}}
+function exportSaved(){const e=$("#ex");e.value=saved.map(x=>x.t).join("\n\n----------\n\n");e.style.display="block";e.select();try{navigator.clipboard?.writeText(e.value)?.catch(()=>{})}catch(_){}}
 const _gi=genItem;genItem=function(){_gi();cur={h:$("#io").innerHTML,t:toTxt($("#io").innerHTML)};$("#svm").textContent=""};
 $("#meta").textContent=`Patch ${VER} \u00b7 ${CH.length} champions \u00b7 ${IT.length} real items used as reference`;
 $("#inote").textContent=`Item recipes start from real components in the game data. ${PC.length} passive designs and ${AC.length} active designs, all hand-written, each with its own mechanic, rolled numbers and scaling. Browse them in the Effect Library tab.`;
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button,.sec").forEach(e=>e.classList.remove("on"));b.classList.add("on");$("#"+b.dataset.t).classList.add("on")});
+document.addEventListener("click",event=>{const button=event.target.closest("button[data-action]");if(!button)return;const index=Number(button.dataset.index);switch(button.dataset.action){case "roll":rollAll();break;case "forge":genItem();break;case "save-item":saveItem();break;case "export":exportSaved();break;case "reroll":if(Number.isInteger(index)&&index>=0&&index<slots.length)reroll(index);break;case "lock":if(Number.isInteger(index)&&index>=0&&index<slots.length)toggleLock(index);break;case "remove":if(Number.isInteger(index)&&index>=0&&index<saved.length)delSaved(index);break;}});
 $("#role").onchange=rollAll;
 $("#lk").onchange=$("#la").onchange=renderLib;rollAll();genItem();renderLib();renderSaved();
 </script></body></html>

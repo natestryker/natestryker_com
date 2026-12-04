@@ -15,7 +15,7 @@ const redirects={
  'creations/pdf-image-converter/index.html':'/creations/converter/',
  'creations/mp4-to-mp3/index.html':'/creations/converter/'
 };
-const pages=['/',...Object.values(redirects),'/games/lol-lab/','/games/riftcraft/','/games/sidestep-school/','/games/tank-intel/','/RiftGuessr/','/Under-the-Rift/dist/','/Image-to-Minecraft-Converter/dist/','/creations/converter/','/creations/converter/support/','/creations/converter/licenses/'];
+const pages=['/',...Object.values(redirects),'/games/lol-lab/','/games/riftcraft/','/games/sidestep-school/','/games/tank-intel/','/RiftGuessr/','/Under-the-Rift/dist/','/Image-to-Minecraft-Converter/dist/','/creations/converter/','/creations/converter/support/','/creations/converter/licenses/','/zoe/','/zoe/matchups/','/zoe/patches/'];
 const read=path=>readFile(new URL(path.replace(/^\//,''),root),'utf8');
 
 test('all clean routes have their own entry page, canonical URL and index normalization',async()=>{
@@ -49,7 +49,7 @@ test('index.html normalization keeps query, hash and history state without reloa
 
 test('page navigation and embedded games use clean URLs and every local resource resolves',async()=>{
  for(const route of pages){const html=await read(route+'index.html');
-  for(const [,attribute,,value] of html.matchAll(/\b(href|src|poster|action|data-src)\s*=\s*(["'])(.*?)\2/g)){
+  for(const [,attribute,,value] of html.matchAll(/\s(href|src|poster|action|data-src)\s*=\s*(["'])(.*?)\2/g)){
    if(!value||value.startsWith('#')||/^(?:data:|blob:|mailto:|tel:|javascript:)/i.test(value))continue;
    const url=new URL(value,origin+route);if(url.origin!==origin)continue;
    if(attribute==='href'||url.pathname.includes('/games/'))assert.ok(!url.pathname.endsWith('.html'),`${route}: ${value}`);

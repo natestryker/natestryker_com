@@ -1,0 +1,1462 @@
+{
+  "schemaVersion": 1,
+  "mappings": {
+    "Aatrox": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ahri": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Akali": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Akshan": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Alistar": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ambessa": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Amumu": {
+      "roles": [
+        "Jungle",
+        "Support"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Anivia": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Annie": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Aphelios": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ashe": {
+      "roles": [
+        "ADC",
+        "Support"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "AurelionSol": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Aurora": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Azir": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Bard": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Belveth": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Blitzcrank": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Brand": {
+      "roles": [
+        "Jungle",
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Braum": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Briar": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Caitlyn": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Camille": {
+      "roles": [
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Cassiopeia": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Chogath": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Corki": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Darius": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Diana": {
+      "roles": [
+        "Jungle",
+        "Mid"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Draven": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "DrMundo": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ekko": {
+      "roles": [
+        "Jungle",
+        "Mid"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Elise": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Evelynn": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ezreal": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Fiddlesticks": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Fiora": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Fizz": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Galio": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Gangplank": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Garen": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Gnar": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Gragas": {
+      "roles": [
+        "Jungle",
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Graves": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Gwen": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Hecarim": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Heimerdinger": {
+      "roles": [
+        "Mid",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Hwei": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Illaoi": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Irelia": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ivern": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Janna": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "JarvanIV": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Jax": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Jayce": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Jhin": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Jinx": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kaisa": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kalista": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Karma": {
+      "roles": [
+        "Mid",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Karthus": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kassadin": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Katarina": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kayle": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kayn": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kennen": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Khazix": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kindred": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Kled": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "KogMaw": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "KSante": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Leblanc": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "LeeSin": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Leona": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Lillia": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Lissandra": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Locke": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://www.youtube.com/watch?v=ynG4T9yLKFs",
+      "verifiedDate": "2026-12-01"
+    },
+    "Lucian": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Lulu": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Lux": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Malphite": {
+      "roles": [
+        "Mid",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Malzahar": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Maokai": {
+      "roles": [
+        "Jungle",
+        "Support"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "MasterYi": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Mel": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Milio": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "MissFortune": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "MonkeyKing": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Mordekaiser": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Morgana": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Naafiri": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nami": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nasus": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nautilus": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Neeko": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nidalee": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nilah": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nocturne": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Nunu": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Olaf": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Orianna": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ornn": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Pantheon": {
+      "roles": [
+        "Jungle",
+        "Mid",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Poppy": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Pyke": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Qiyana": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Quinn": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Rakan": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Rammus": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "RekSai": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Rell": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Renata": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Renekton": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Rengar": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Riven": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Rumble": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ryze": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Samira": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sejuani": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Senna": {
+      "roles": [
+        "ADC",
+        "Support"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Seraphine": {
+      "roles": [
+        "ADC",
+        "Support"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sett": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Shaco": {
+      "roles": [
+        "Jungle",
+        "Support"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Shen": {
+      "roles": [
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Shyvana": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Singed": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sion": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sivir": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Skarner": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Smolder": {
+      "roles": [
+        "ADC",
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sona": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Soraka": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Swain": {
+      "roles": [
+        "ADC",
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Sylas": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Syndra": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "TahmKench": {
+      "roles": [
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Taliyah": {
+      "roles": [
+        "Jungle",
+        "Mid"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Talon": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Taric": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Teemo": {
+      "roles": [
+        "Jungle",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Thresh": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Tristana": {
+      "roles": [
+        "ADC",
+        "Mid"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Trundle": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Tryndamere": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "TwistedFate": {
+      "roles": [
+        "ADC",
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Twitch": {
+      "roles": [
+        "ADC",
+        "Support"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Udyr": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Urgot": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Varus": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Vayne": {
+      "roles": [
+        "ADC",
+        "Top"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Veigar": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Velkoz": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Vex": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Vi": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Viego": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Viktor": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Vladimir": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Volibear": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Warwick": {
+      "roles": [
+        "Jungle",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Xayah": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Xerath": {
+      "roles": [
+        "Mid",
+        "Support"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "XinZhao": {
+      "roles": [
+        "Jungle"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Yasuo": {
+      "roles": [
+        "ADC",
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Yone": {
+      "roles": [
+        "Mid",
+        "Top"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Yorick": {
+      "roles": [
+        "Top"
+      ],
+      "primaryRole": "Top",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Yunara": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Yuumi": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zaahen": {
+      "roles": [
+        "Top",
+        "Jungle"
+      ],
+      "primaryRole": "Top",
+      "source": "https://wiki.leagueoflegends.com/en-us/Zaahen",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zac": {
+      "roles": [
+        "Jungle",
+        "Support",
+        "Top"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zed": {
+      "roles": [
+        "Jungle",
+        "Mid"
+      ],
+      "primaryRole": "Jungle",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zeri": {
+      "roles": [
+        "ADC"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Ziggs": {
+      "roles": [
+        "ADC",
+        "Mid"
+      ],
+      "primaryRole": "ADC",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zilean": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zoe": {
+      "roles": [
+        "Mid"
+      ],
+      "primaryRole": "Mid",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    },
+    "Zyra": {
+      "roles": [
+        "Support"
+      ],
+      "primaryRole": "Support",
+      "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+      "verifiedDate": "2026-12-01"
+    }
+  },
+  "source": "https://cdn.merakianalytics.com/riot/lol/resources/latest/en-US/champions.json",
+  "sourceNote": "Editable positions from Meraki plus individually sourced additions. Roles are separate from Riot champion classes. Existing manual mappings are preserved.",
+  "lastRefresh": "2026-12-02T01:54:12.454Z"
+}

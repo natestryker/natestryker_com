@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Zoe Guide Editor · Local</title>
+  <link rel="icon" href="/images/favicon.png">
+  <link rel="stylesheet" href="/zoe/css/zoe.css">
+  <link rel="stylesheet" href="/__editor/editor.css">
+</head>
+<body class="editor-page">
+  <header class="editor-toolbar">
+    <a class="editor-brand" href="/zoe/" target="_blank">Zoe <span>Editor</span></a>
+    <span class="local-label">LOCAL ONLY</span>
+    <span id="save-state" role="status">Loading guide…</span>
+    <div class="toolbar-actions">
+      <button data-action="undo" title="Undo (Ctrl+Z)">Undo</button>
+      <button data-action="redo" title="Redo (Ctrl+Shift+Z)">Redo</button>
+      <button data-action="save-draft">Save draft</button>
+      <button data-action="backup">Backup</button>
+      <button data-action="import">Import</button>
+      <button data-action="export">Export JSON</button>
+      <button data-action="csv-export">Export CSV</button>
+      <button data-action="save-public" class="primary">Save public files</button>
+    </div>
+  </header>
+  <div id="notice" class="editor-notice" role="status" hidden></div>
+  <div class="editor-layout">
+    <aside class="editor-sidebar" aria-label="Champion navigation">
+      <div class="sidebar-controls">
+        <label>Champion search<input id="champion-search" type="search" placeholder="Search champions" autocomplete="off"></label>
+        <div class="two-columns"><label>Role<select id="role-filter"><option value="">All roles</option><option>Top</option><option>Jungle</option><option>Mid</option><option>ADC</option><option>Support</option></select></label>
+        <label>Status<select id="status-filter"><option value="">All statuses</option><option value="unstarted">Unstarted</option><option value="in-progress">In progress</option><option value="completed">Completed</option><option value="needsReview">Needs review</option><option value="unrated">Unrated</option></select></label></div>
+        <div class="sidebar-buttons"><button data-action="dashboard">Dashboard</button><button data-action="next-unfinished">Next unfinished</button><button data-action="settings">Guide settings</button></div>
+        <div class="bulk-summary"><label><input id="select-visible" type="checkbox"> Select visible</label><button data-action="bulk">Edit selected <span id="selection-count">0</span></button></div>
+      </div>
+      <div id="champion-list" class="editor-champion-list" role="list"></div>
+    </aside>
+    <main class="editor-main" id="editor-main"><p class="loading">Loading local data…</p></main>
+  </div>
+  <dialog id="modal"><div id="modal-content"></div><button class="modal-close" data-action="close-modal" aria-label="Close dialog">×</button></dialog>
+  <input id="file-input" type="file" accept=".json,.csv,application/json,text/csv" hidden>
+  <script type="module" src="/__editor/editor.js"></script>
+</body>
+</html>

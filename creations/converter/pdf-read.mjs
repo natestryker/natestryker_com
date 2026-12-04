@@ -6,7 +6,7 @@ async function lib(){
 }
 export async function readPDF(file,target,options,progress,control){
   const reader=await lib(),assets=new URL('../pdf-image-converter/vendor/pdfjs/',import.meta.url).href;
-  const task=reader.getDocument({data:new Uint8Array(await file.arrayBuffer()),password:options.password||'',cMapUrl:assets+'cmaps/',cMapPacked:true,standardFontDataUrl:assets+'standard_fonts/',wasmUrl:assets+'wasm/',iccUrl:assets+'iccs/',isEvalSupported:false});
+  const task=reader.getDocument({data:new Uint8Array(await file.arrayBuffer()),password:options.password||'',cMapUrl:assets+'cmaps/',cMapPacked:true,standardFontDataUrl:assets+'standard_fonts/',wasmUrl:assets+'wasm/',iccUrl:assets+'iccs/',isEvalSupported:false,enableScripting:false});
   control.cancel=()=>task.destroy();let canvas;
   try{
     const pdf=await task.promise,pages=orderedPages(options.pages||'',pdf.numPages),outputs=[],textPages=[];let total=0;

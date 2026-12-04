@@ -50,8 +50,8 @@ export function parseXML(text){
     if(depth>80)throw new Error('XML nesting is too deep.');
     const children=[...node.children],attrs=Object.fromEntries([...node.attributes].map(a=>['@'+a.name,a.value]));
     if(!children.length&&!Object.keys(attrs).length)return node.textContent;
-    const out=attrs;
-    for(const child of children){const value=ordinary(child,depth+1);if(Object.hasOwn(out,child.tagName)){if(!Array.isArray(out[child.tagName]))out[child.tagName]=[out[child.tagName]];out[child.tagName].push(value);}else out[child.tagName]=value;}
+    const out=Object.assign(Object.create(null),attrs);
+    for(const child of children){if(['__proto__','constructor','prototype'].includes(child.tagName))throw new Error('Reserved object keys are not supported.');const value=ordinary(child,depth+1);if(Object.hasOwn(out,child.tagName)){if(!Array.isArray(out[child.tagName]))out[child.tagName]=[out[child.tagName]];out[child.tagName].push(value);}else out[child.tagName]=value;}
     const text=[...node.childNodes].filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join('').trim();if(text)out['#text']=text;return out;
   }
   const root=doc.documentElement;

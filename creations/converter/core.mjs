@@ -10,7 +10,8 @@ export function decode(bytes) {
 export function stem(name) { return name.replace(/\.(tar\.gz|[^.]+)$/i,'').replace(/[<>:"/\\|?*\x00-\x1f]/g,'-').replace(/[. ]+$/,'').slice(0,110) || 'converted'; }
 export function sizeLabel(bytes) { return bytes < 1024 ? `${bytes} B` : bytes < 1024**2 ? `${(bytes/1024).toFixed(1)} KB` : `${(bytes/1024**2).toFixed(2)} MB`; }
 export function safePath(value) {
-  if (!value || value.includes('\0') || value.includes('\\') || value.startsWith('/') || /^[a-z]:/i.test(value) || value.split('/').some(part => part === '..' || part === '.')) throw new Error('This archive contains an unsafe path and cannot be processed.');
+  const parts=typeof value==='string'?value.replace(/\/$/,'').split('/'):[];
+  if (!value || !parts.length || /[\\<>:"|?*\x00-\x1f]/.test(value) || value.startsWith('/') || parts.some(part=>!part||part==='..'||part==='.'||/[. ]$/.test(part)||/^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(part))) throw new Error('This archive contains an unsafe path and cannot be processed.');
   return value;
 }
 export function uniqueNames(outputs) {

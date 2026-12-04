@@ -1,0 +1,5714 @@
+{
+  "schemaVersion": 1,
+  "matchups": {
+    "Aatrox": {
+      "championId": "Aatrox",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ahri": {
+      "championId": "Ahri",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Akali": {
+      "championId": "Akali",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Akshan": {
+      "championId": "Akshan",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Alistar": {
+      "championId": "Alistar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ambessa": {
+      "championId": "Ambessa",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Amumu": {
+      "championId": "Amumu",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Anivia": {
+      "championId": "Anivia",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Annie": {
+      "championId": "Annie",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Aphelios": {
+      "championId": "Aphelios",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ashe": {
+      "championId": "Ashe",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "AurelionSol": {
+      "championId": "AurelionSol",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Aurora": {
+      "championId": "Aurora",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Azir": {
+      "championId": "Azir",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Bard": {
+      "championId": "Bard",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Belveth": {
+      "championId": "Belveth",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Blitzcrank": {
+      "championId": "Blitzcrank",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Brand": {
+      "championId": "Brand",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Braum": {
+      "championId": "Braum",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Briar": {
+      "championId": "Briar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Caitlyn": {
+      "championId": "Caitlyn",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Camille": {
+      "championId": "Camille",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Cassiopeia": {
+      "championId": "Cassiopeia",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Chogath": {
+      "championId": "Chogath",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Corki": {
+      "championId": "Corki",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Darius": {
+      "championId": "Darius",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Diana": {
+      "championId": "Diana",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "DrMundo": {
+      "championId": "DrMundo",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Draven": {
+      "championId": "Draven",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ekko": {
+      "championId": "Ekko",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Elise": {
+      "championId": "Elise",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Evelynn": {
+      "championId": "Evelynn",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ezreal": {
+      "championId": "Ezreal",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Fiddlesticks": {
+      "championId": "Fiddlesticks",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Fiora": {
+      "championId": "Fiora",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Fizz": {
+      "championId": "Fizz",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Galio": {
+      "championId": "Galio",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Gangplank": {
+      "championId": "Gangplank",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Garen": {
+      "championId": "Garen",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Gnar": {
+      "championId": "Gnar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Gragas": {
+      "championId": "Gragas",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Graves": {
+      "championId": "Graves",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Gwen": {
+      "championId": "Gwen",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Hecarim": {
+      "championId": "Hecarim",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Heimerdinger": {
+      "championId": "Heimerdinger",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Hwei": {
+      "championId": "Hwei",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Illaoi": {
+      "championId": "Illaoi",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Irelia": {
+      "championId": "Irelia",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ivern": {
+      "championId": "Ivern",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Janna": {
+      "championId": "Janna",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "JarvanIV": {
+      "championId": "JarvanIV",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Jax": {
+      "championId": "Jax",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Jayce": {
+      "championId": "Jayce",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Jhin": {
+      "championId": "Jhin",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Jinx": {
+      "championId": "Jinx",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "KSante": {
+      "championId": "KSante",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kaisa": {
+      "championId": "Kaisa",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kalista": {
+      "championId": "Kalista",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Karma": {
+      "championId": "Karma",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Karthus": {
+      "championId": "Karthus",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kassadin": {
+      "championId": "Kassadin",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Katarina": {
+      "championId": "Katarina",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kayle": {
+      "championId": "Kayle",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kayn": {
+      "championId": "Kayn",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kennen": {
+      "championId": "Kennen",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Khazix": {
+      "championId": "Khazix",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kindred": {
+      "championId": "Kindred",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Kled": {
+      "championId": "Kled",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "KogMaw": {
+      "championId": "KogMaw",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Leblanc": {
+      "championId": "Leblanc",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "LeeSin": {
+      "championId": "LeeSin",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Leona": {
+      "championId": "Leona",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Lillia": {
+      "championId": "Lillia",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Lissandra": {
+      "championId": "Lissandra",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Locke": {
+      "championId": "Locke",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Lucian": {
+      "championId": "Lucian",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Lulu": {
+      "championId": "Lulu",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Lux": {
+      "championId": "Lux",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Malphite": {
+      "championId": "Malphite",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Malzahar": {
+      "championId": "Malzahar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Maokai": {
+      "championId": "Maokai",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "MasterYi": {
+      "championId": "MasterYi",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Mel": {
+      "championId": "Mel",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Milio": {
+      "championId": "Milio",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "MissFortune": {
+      "championId": "MissFortune",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Mordekaiser": {
+      "championId": "Mordekaiser",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Morgana": {
+      "championId": "Morgana",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Naafiri": {
+      "championId": "Naafiri",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nami": {
+      "championId": "Nami",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nasus": {
+      "championId": "Nasus",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nautilus": {
+      "championId": "Nautilus",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Neeko": {
+      "championId": "Neeko",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nidalee": {
+      "championId": "Nidalee",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nilah": {
+      "championId": "Nilah",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nocturne": {
+      "championId": "Nocturne",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Nunu": {
+      "championId": "Nunu",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Olaf": {
+      "championId": "Olaf",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Orianna": {
+      "championId": "Orianna",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ornn": {
+      "championId": "Ornn",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Pantheon": {
+      "championId": "Pantheon",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Poppy": {
+      "championId": "Poppy",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Pyke": {
+      "championId": "Pyke",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Qiyana": {
+      "championId": "Qiyana",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Quinn": {
+      "championId": "Quinn",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Rakan": {
+      "championId": "Rakan",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Rammus": {
+      "championId": "Rammus",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "RekSai": {
+      "championId": "RekSai",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Rell": {
+      "championId": "Rell",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Renata": {
+      "championId": "Renata",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Renekton": {
+      "championId": "Renekton",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Rengar": {
+      "championId": "Rengar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Riven": {
+      "championId": "Riven",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Rumble": {
+      "championId": "Rumble",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ryze": {
+      "championId": "Ryze",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Samira": {
+      "championId": "Samira",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sejuani": {
+      "championId": "Sejuani",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Senna": {
+      "championId": "Senna",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Seraphine": {
+      "championId": "Seraphine",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sett": {
+      "championId": "Sett",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Shaco": {
+      "championId": "Shaco",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Shen": {
+      "championId": "Shen",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Shyvana": {
+      "championId": "Shyvana",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Singed": {
+      "championId": "Singed",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sion": {
+      "championId": "Sion",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sivir": {
+      "championId": "Sivir",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Skarner": {
+      "championId": "Skarner",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Smolder": {
+      "championId": "Smolder",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sona": {
+      "championId": "Sona",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Soraka": {
+      "championId": "Soraka",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Swain": {
+      "championId": "Swain",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Sylas": {
+      "championId": "Sylas",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Syndra": {
+      "championId": "Syndra",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "TahmKench": {
+      "championId": "TahmKench",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Taliyah": {
+      "championId": "Taliyah",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Talon": {
+      "championId": "Talon",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Taric": {
+      "championId": "Taric",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Teemo": {
+      "championId": "Teemo",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Thresh": {
+      "championId": "Thresh",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Tristana": {
+      "championId": "Tristana",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Trundle": {
+      "championId": "Trundle",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Tryndamere": {
+      "championId": "Tryndamere",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "TwistedFate": {
+      "championId": "TwistedFate",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Twitch": {
+      "championId": "Twitch",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Udyr": {
+      "championId": "Udyr",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Urgot": {
+      "championId": "Urgot",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Varus": {
+      "championId": "Varus",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Vayne": {
+      "championId": "Vayne",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Veigar": {
+      "championId": "Veigar",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Velkoz": {
+      "championId": "Velkoz",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Vex": {
+      "championId": "Vex",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Vi": {
+      "championId": "Vi",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Viego": {
+      "championId": "Viego",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Viktor": {
+      "championId": "Viktor",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Vladimir": {
+      "championId": "Vladimir",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Volibear": {
+      "championId": "Volibear",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Warwick": {
+      "championId": "Warwick",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "MonkeyKing": {
+      "championId": "MonkeyKing",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Xayah": {
+      "championId": "Xayah",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Xerath": {
+      "championId": "Xerath",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "XinZhao": {
+      "championId": "XinZhao",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Yasuo": {
+      "championId": "Yasuo",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Yone": {
+      "championId": "Yone",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Yorick": {
+      "championId": "Yorick",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Yunara": {
+      "championId": "Yunara",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Yuumi": {
+      "championId": "Yuumi",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zaahen": {
+      "championId": "Zaahen",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zac": {
+      "championId": "Zac",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zed": {
+      "championId": "Zed",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zeri": {
+      "championId": "Zeri",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Ziggs": {
+      "championId": "Ziggs",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zilean": {
+      "championId": "Zilean",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zoe": {
+      "championId": "Zoe",
+      "ratings": {
+        "overall": "na",
+        "laning": "na",
+        "outOfLane": "na"
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    },
+    "Zyra": {
+      "championId": "Zyra",
+      "ratings": {
+        "overall": null,
+        "laning": null,
+        "outOfLane": null
+      },
+      "runePages": [],
+      "summonerSpellSets": [],
+      "startingItemSets": [],
+      "builds": [],
+      "situationalItems": [],
+      "abilityOrder": {
+        "levels": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "maxOrder": [],
+        "alternatives": []
+      },
+      "quickTip": "",
+      "notes": "",
+      "roleOverrides": {},
+      "presetReferences": {},
+      "lastReviewedPatch": null,
+      "lastModified": null,
+      "status": "unstarted",
+      "needsReview": false
+    }
+  }
+}
