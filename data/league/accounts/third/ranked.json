@@ -2224,5 +2224,26 @@
         "losses": 85
       }
     ]
+  },
+  {
+    "at": "2026-12-15T05:42:15.826Z",
+    "entries": [
+      {
+        "queueType": "RANKED_FLEX_SR",
+        "tier": "EMERALD",
+        "rank": "I",
+        "leaguePoints": 75,
+        "wins": 28,
+        "losses": 21
+      },
+      {
+        "queueType": "RANKED_SOLO_5x5",
+        "tier": "MASTER",
+        "rank": "I",
+        "leaguePoints": 759,
+        "wins": 110,
+        "losses": 86
+      }
+    ]
   }
 ]
