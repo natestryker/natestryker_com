@@ -1,0 +1,54 @@
+.art[data-card] .cardbottom span {
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:2.5cqw;
+ font-size:6.9cqw;
+}
+.art[data-card] .cardbottom span::before {
+ content:"";
+ width:14cqw;
+ height:12cqw;
+ background:var(--team-mark) center/contain no-repeat;
+ filter:drop-shadow(0 0 1.3cqw #ffffff70);
+}
+.art[data-team="100 Thieves"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b9/100_Thieveslogo_square.png/revision/latest/scale-to-width-down/240?cb=20210621230652"); }
+.art[data-team="Alliance"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0d/Alliancelogo_square.png/revision/latest/scale-to-width-down/240?cb=20220513212723"); }
+.art[data-team="Anyone's Legend"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/AL.png"); }
+.art[data-team="Bilibili Gaming"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/BLG.png"); }
+.art[data-team="Cloud9"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/C9.png"); }
+.art[data-team="Counter Logic Gaming"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/37/Counter_Logic_Gaminglogo_square.png/revision/latest/scale-to-width-down/240?cb=20230408161825"); }
+.art[data-team="DAMWON Gaming"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6d/DAMWON_Gaminglogo_square.png/revision/latest/scale-to-width-down/240?cb=20200224094730"); }
+.art[data-team="DRX"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/DRX.png"); }
+.art[data-team="DWG KIA"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/DK.png"); }
+.art[data-team="EDward Gaming"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/EDG.png"); }
+.art[data-team="FC Schalke 04 Esports"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0f/FC_Schalke_04_Esportslogo_square.png/revision/latest/scale-to-width-down/240?cb=20210319040040"); }
+.art[data-team="FlyQuest"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/FLY.png"); }
+.art[data-team="Fnatic"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/FNC.png"); }
+.art[data-team="FunPlus Phoenix"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b1/FunPlus_Phoenixlogo_square.png/revision/latest/scale-to-width-down/240?cb=20230426040632"); }
+.art[data-team="G2 Esports"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/G2.png"); }
+.art[data-team="Gen.G"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/GEN.png"); }
+.art[data-team="Griffin (Korean Team)"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8c/Griffin_%28Korean_Team%29logo_square.png/revision/latest/scale-to-width-down/240?cb=20230512035736"); }
+.art[data-team="Hanwha Life Esports"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/HLE.png"); }
+.art[data-team="Immortals"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b5/Immortalslogo_square.png/revision/latest/scale-to-width-down/240?cb=20230323063327"); }
+.art[data-team="Invictus Gaming"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/IG.png"); }
+.art[data-team="JD Gaming"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/JDG.png"); }
+.art[data-team="KT Rolster"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/KT.png"); }
+.art[data-team="LNG Esports"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/LNG.png"); }
+.art[data-team="LYON (2024 American Team)"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/LYON.png"); }
+.art[data-team="Longzhu Gaming"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/42/LongZhu_Gaminglogo_square.png/revision/latest/scale-to-width-down/240?cb=20180529204628"); }
+.art[data-team="MAD Lions"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ec/MAD_Lions_Old_Logo.png/revision/latest/scale-to-width-down/240?cb=20230426130524"); }
+.art[data-team="Misfits Gaming"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9a/Misfits_Gaminglogo_square.png/revision/latest/scale-to-width-down/240?cb=20241106014230"); }
+.art[data-team="Movistar KOI"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/MKOI.png"); }
+.art[data-team="NRG"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e7/NRGlogo_square.png/revision/latest/scale-to-width-down/240?cb=20260111203709"); }
+.art[data-team="Origen"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/12/Origenlogo_square.png/revision/latest/scale-to-width-down/240?cb=20241106020202"); }
+.art[data-team="ROX Tigers"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fa/ROX_Tigerslogo_square.png/revision/latest/scale-to-width-down/240?cb=20180523175451"); }
+.art[data-team="Rogue (European Team)"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a4/Rogue_%28European_Team%29logo_square.png/revision/latest/scale-to-width-down/240?cb=20231125191715"); }
+.art[data-team="Royal Never Give Up"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/Royal_Never_Give_Uplogo_square.png/revision/latest/scale-to-width-down/240?cb=20260204111738"); }
+.art[data-team="SK Telecom T1"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/59/SK_Telecom_T1logo_square.png/revision/latest/scale-to-width-down/240?cb=20221015010024"); }
+.art[data-team="Splyce"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/Splycelogo_square.png/revision/latest/scale-to-width-down/240?cb=20230426223843"); }
+.art[data-team="T1"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/T1.png"); }
+.art[data-team="TSM"] { --team-mark:url("https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/09/TSMlogo_square.png/revision/latest/scale-to-width-down/240?cb=20251228120232"); }
+.art[data-team="Team Liquid"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/TL.png"); }
+.art[data-team="Top Esports"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/TES.png"); }
+.art[data-team="Weibo Gaming"] { --team-mark:url("/Under-the-Rift/dist/assets/teams/WBG.png"); }
