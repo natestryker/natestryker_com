@@ -4,11 +4,11 @@
   "backfillEnd": 1794074853,
   "backfillOffset": 256,
   "backfillDone": true,
-  "lastPoll": 1798150363,
-  "lastAttemptAt": "2026-12-24T22:12:43.910Z",
+  "lastPoll": 1798166119,
+  "lastAttemptAt": "2026-12-25T02:35:19.746Z",
   "lastError": null,
   "backfillExhausted": true,
   "lastProgressAt": "2026-11-07T19:35:27.690Z",
   "pendingCount": 0,
-  "lastSuccessAt": "2026-12-24T22:12:47.983Z"
+  "lastSuccessAt": "2026-12-25T02:35:23.999Z"
 }
