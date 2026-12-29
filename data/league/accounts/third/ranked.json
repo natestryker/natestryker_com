@@ -3400,5 +3400,26 @@
         "losses": 86
       }
     ]
+  },
+  {
+    "at": "2026-12-29T10:02:14.219Z",
+    "entries": [
+      {
+        "queueType": "RANKED_FLEX_SR",
+        "tier": "EMERALD",
+        "rank": "I",
+        "leaguePoints": 75,
+        "wins": 28,
+        "losses": 21
+      },
+      {
+        "queueType": "RANKED_SOLO_5x5",
+        "tier": "DIAMOND",
+        "rank": "I",
+        "leaguePoints": 75,
+        "wins": 110,
+        "losses": 86
+      }
+    ]
   }
 ]
